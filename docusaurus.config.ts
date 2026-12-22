@@ -1,6 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
 import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
+import { GlobExcludeDefault } from "@docusaurus/utils";
 
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
@@ -56,6 +57,9 @@ const config: Config = {
           numberPrefixParser(filename) {
             return { numberPrefix: undefined, filename };
           },
+          // `每日推荐/reference/` 是检索规则、状态库和历史档案，不发布到站点。
+          // 自定义 exclude 会覆盖默认值，所以拼上 Docusaurus 的默认规则。
+          exclude: [...GlobExcludeDefault, "**/每日推荐/reference/**"],
         },
         blog: {
           showReadingTime: true,
