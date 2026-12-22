@@ -16,7 +16,7 @@ Hi, thank you for visiting here ;-)
 
 一句话规则：**会持续累积、没有"写完"那一天的放 `content/`（工作底稿）；一次写完、成文的放 `blog/`（成品）。**
 
-其中 `content/paper/每日推荐/` 按 ISO 周归档每日简报：`YYYY-Www.md`（每天在文末追加当天内容），检索规则、去重状态与运行日志在 `reference/`。
+其中 `content/paper/每日推荐/` 按 ISO 周归档每日简报：`YYYY-Www.md`（每天在文末追加当天内容），检索规则、去重状态（SQLite）与运行日志在 `reference/`。
 
 同一件事可以两边都有：`content/` 里是过程笔记，`blog/` 里是最后的成文总结，blog 里可以链接回底稿。
 
