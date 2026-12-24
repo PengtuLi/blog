@@ -95,8 +95,8 @@ Boris 反复强调、且自称"过去一年依然没过时"的一条：**让 Cla
 
 ## 参考
 
-- Boris 的 X 原帖（12 条工作流）：<https://x.com/bcherny/status/2135821781680509089>
-- 36氪编译《超一年未手写代码，团队取消长期路线图，Claude Code 之父公开最新 AI 编程工作流》：<https://eu.36kr.com/zh/p/4125665777160704>
-- 36氪英文《The Singularity Has Arrived: Claude Code's Father Unveils Groundbreaking New Thesis》：<https://eu.36kr.com/en/p/4124039920996358>
-- 量子位《奇点已至！刚刚，Claude Code 之父发表长文：人类只剩想象力》：<https://www.qbitai.com/2026/12/518900.html>
-- GIGAZINE 英文报道：<https://gigazine.net/gsc_news/en/20261223-software-singularity/>
+- Boris 的 X 原帖（12 条工作流）：[x.com/bcherny/status/2135821781680509089](https://x.com/bcherny/status/2135821781680509089)
+- 36氪编译《超一年未手写代码，团队取消长期路线图，Claude Code 之父公开最新 AI 编程工作流》：[eu.36kr.com/zh/p/4125665777160704](https://eu.36kr.com/zh/p/4125665777160704)
+- 36氪英文《The Singularity Has Arrived: Claude Code's Father Unveils Groundbreaking New Thesis》：[eu.36kr.com/en/p/4124039920996358](https://eu.36kr.com/en/p/4124039920996358)
+- 量子位《奇点已至！刚刚，Claude Code 之父发表长文：人类只剩想象力》：[qbitai.com/2026/12/518900](https://www.qbitai.com/2026/12/518900.html)
+- GIGAZINE 英文报道：[gigazine.net/gsc_news/en/20261223-software-singularity](https://gigazine.net/gsc_news/en/20261223-software-singularity/)
