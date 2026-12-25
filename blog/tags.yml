@@ -32,6 +32,10 @@ linux:
   label: LINUX
   permalink: /linux
 
+academic:
+  label: ACADEMIC
+  permalink: /academic
+
 # 话题层-工具
 neovim:
   label: NEOVIM
